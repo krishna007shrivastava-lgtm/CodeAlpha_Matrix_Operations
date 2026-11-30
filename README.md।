@@ -1,0 +1,25 @@
+
+# Matrix Operations in C
+
+## Project Description
+A C programming project to perform basic matrix operations.
+
+## Features
+- Matrix Addition
+- Matrix Multiplication
+- Matrix Transpose
+
+## Concepts Used
+- 2D Arrays
+- Functions
+- Nested Loops
+- C Programming
+
+## Matrix Size
+2 x 2
+
+## Author
+Aniruddh Shrivastava
+
+## Internship
+CodeAlpha C Programming Internship
